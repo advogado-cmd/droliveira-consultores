@@ -22,7 +22,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <Section tone="paper">
         <div className="grid gap-10 md:grid-cols-[1fr_1.6fr] md:items-start">
           <div>
-            <Image src="/consultor.jpg" alt={c.about.name} width={640} height={800} className="w-full rounded-card border-4 border-gold object-cover" priority />
+            <Image src="/consultor-sobre.jpg" alt={c.about.name} width={640} height={800} className="w-full rounded-card border-4 border-gold object-cover" priority />
           </div>
           <div>
             <Eyebrow>{c.about.title}</Eyebrow>

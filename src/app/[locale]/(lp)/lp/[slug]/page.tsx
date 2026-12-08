@@ -7,6 +7,7 @@ import { buildAlternates } from "@/lib/seo";
 import { Eyebrow, H1, H2, JsonLd } from "@/components/ui";
 import { IconBadge, Icons } from "@/components/icons";
 import ImageFrame from "@/components/ImageFrame";
+import { SECTOR_PHOTO } from "@/lib/photos";
 import LeadForm from "@/components/LeadForm";
 import { BRAND } from "@/lib/site";
 
@@ -50,7 +51,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
             <ul className="mt-5 grid gap-2">{sector.analyse.map((a) => <li key={a} className="flex gap-3 rounded-card border border-navy/10 bg-white p-3 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-oliva" />{a}</li>)}</ul>
             <p className="mt-4 text-sm text-slate">{sector.outcome}</p>
           </div>
-          <ImageFrame brief={sector.imageBrief} src={sector.image} alt={sector.name} ratio="4/3" />
+          <ImageFrame brief={sector.imageBrief} src={sector.image ?? SECTOR_PHOTO[sector.key]} alt={sector.name} ratio="4/3" />
         </div>
       </section>
       <section className="bg-cream py-14">

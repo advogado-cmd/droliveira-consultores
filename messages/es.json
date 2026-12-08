@@ -18,14 +18,15 @@
     "ma": "Fusiones y adquisiciones"
   },
   "footer": {
-    "tagline": "La salud de su empresa, examinada por completo.",
+    "tagline": "Inteligencia Competitiva en Salud: la salud de su empresa, examinada por completo.",
     "cities": "São Paulo · Recife · Belém",
     "legal": "Legal",
     "privacy": "Privacidad",
     "cookies": "Cookies",
     "terms": "Términos de uso",
     "rights": "Todos los derechos reservados.",
-    "disclaimer": "Dr Oliveira Consultores Associados presta consultoría de gestión, mercado y conformidad operativa. No presta servicios jurídicos, médicos ni veterinarios."
+    "disclaimer": "Dr Oliveira Consultores Associados presta consultoría de gestión, mercado y conformidad operativa. No presta servicios jurídicos, médicos ni veterinarios.",
+    "poweredBy": "Powered by"
   },
   "lang": {
     "label": "Idioma",
@@ -64,6 +65,8 @@
     "allSectors": "Todos los sectores",
     "howItWorks": "Cómo funciona el examen",
     "threeLenses": "Cuatro sistemas vitales, un examen",
+    "signature": "Inteligencia Competitiva en Salud",
+    "drivers": "Tres motivos que sientan al dueño a la mesa",
     "forWhom": "Para quién",
     "credentials": "Credenciales",
     "services": "Servicios",

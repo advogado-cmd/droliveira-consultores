@@ -6,6 +6,7 @@ import { buildAlternates } from "@/lib/seo";
 import { Section, Eyebrow, H1, H2, ButtonLink, Faq, JsonLd } from "@/components/ui";
 import { Icons, IconBadge } from "@/components/icons";
 import ImageFrame from "@/components/ImageFrame";
+import { PHOTOS } from "@/lib/photos";
 import { BRAND } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -26,7 +27,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             <H1 light>{c.ma.title}</H1>
             <p className="mt-5 max-w-2xl text-lg text-cream/85">{c.ma.intro}</p>
           </div>
-          <ImageFrame brief={c.images.investors} ratio="4/3" tone="dark" />
+          <ImageFrame brief={c.images.investors} src={PHOTOS.ma} alt="" ratio="4/3" tone="dark" />
         </div>
       </section>
       <Section tone="paper">

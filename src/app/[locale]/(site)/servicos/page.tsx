@@ -7,6 +7,7 @@ import { Section, Eyebrow, H1, H2, ButtonLink, Faq, JsonLd } from "@/components/
 import { BRAND } from "@/lib/site";
 import { IconBadge, serviceIcons, peopleIcons } from "@/components/icons";
 import ImageFrame from "@/components/ImageFrame";
+import { PHOTOS } from "@/lib/photos";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params; const c = getContent(locale);
@@ -23,7 +24,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <Eyebrow>{t("services")}</Eyebrow>
         <div className="grid gap-8 md:grid-cols-[1.4fr_1fr] md:items-center">
           <div><H1>{c.services.title}</H1><p className="mt-4 max-w-prose text-lg text-slate">{c.services.intro}</p></div>
-          <ImageFrame brief={c.images.services} ratio="4/3" />
+          <ImageFrame brief={c.images.services} src={PHOTOS.services} alt="" ratio="4/3" />
         </div>
       </Section>
       <Section tone="cream" className="pt-0 md:pt-0">
@@ -62,7 +63,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           ))}
         </div>
         <p className="mt-4 max-w-prose text-xs text-slate">{c.people.note}</p>
-        <div className="mt-8 max-w-2xl"><ImageFrame brief={c.images.people} ratio="21/9" /></div>
+        <div className="mt-8 max-w-2xl"><ImageFrame brief={c.images.people} src={PHOTOS.people} alt="" ratio="21/9" /></div>
       </Section>
       <Section tone="cream"><Faq items={c.faq} title={t("faq")} /></Section>
       <JsonLd data={ld} />

@@ -6,6 +6,7 @@ import { buildAlternates } from "@/lib/seo";
 import { Section, Eyebrow, H1, H2, ButtonLink, Faq } from "@/components/ui";
 import { IconBadge, moveIcons } from "@/components/icons";
 import ImageFrame from "@/components/ImageFrame";
+import { PHOTOS } from "@/lib/photos";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params; const c = getContent(locale);
@@ -21,7 +22,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <Eyebrow>{t("method")}</Eyebrow>
         <div className="grid gap-8 md:grid-cols-[1.4fr_1fr] md:items-center">
           <div><H1>{c.method.title}</H1><p className="mt-5 max-w-prose text-lg leading-relaxed">{c.method.intro}</p></div>
-          <ImageFrame brief={c.images.method} ratio="1/1" />
+          <ImageFrame brief={c.images.method} src={PHOTOS.method} alt="" ratio="1/1" />
         </div>
       </Section>
       <Section tone="navy" className="pt-0 md:pt-0">

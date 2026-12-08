@@ -75,6 +75,7 @@ export type SiteContent = {
     ctaPrimary: string;
     ctaSecondary: string;
     lenses: { title: string; text: string }[];
+    drivers: { title: string; text: string }[];
     moves: { n: string; title: string; text: string }[];
     forWhom: string;
     proof: { title: string; text: string };

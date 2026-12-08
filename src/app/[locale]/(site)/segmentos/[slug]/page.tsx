@@ -9,6 +9,7 @@ import { Section, Eyebrow, H1, H2, ButtonLink, Faq, JsonLd } from "@/components/
 import { BRAND } from "@/lib/site";
 import { IconBadge, Icons } from "@/components/icons";
 import ImageFrame from "@/components/ImageFrame";
+import { SECTOR_PHOTO } from "@/lib/photos";
 
 export function generateStaticParams() { return allSectorParams(); }
 
@@ -33,7 +34,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             <Eyebrow light>{s.name}</Eyebrow>
             <H1 light>{s.headline}</H1>
           </div>
-          <ImageFrame brief={s.imageBrief} src={s.image} alt={s.name} ratio="4/3" tone="dark" />
+          <ImageFrame brief={s.imageBrief} src={s.image ?? SECTOR_PHOTO[s.key]} alt={s.name} ratio="4/3" tone="dark" />
         </div>
       </section>
       <Section tone="paper">

@@ -18,14 +18,15 @@
     "ma": "Mergers & acquisitions"
   },
   "footer": {
-    "tagline": "The health of your company, examined in full.",
+    "tagline": "Competitive Intelligence for Healthcare: the health of your company, examined in full.",
     "cities": "São Paulo · Recife · Belém",
     "legal": "Legal",
     "privacy": "Privacy",
     "cookies": "Cookies",
     "terms": "Terms of use",
     "rights": "All rights reserved.",
-    "disclaimer": "Dr Oliveira Consultores Associados provides management, market and operational-compliance consulting. It does not provide legal, medical or veterinary services."
+    "disclaimer": "Dr Oliveira Consultores Associados provides management, market and operational-compliance consulting. It does not provide legal, medical or veterinary services.",
+    "poweredBy": "Powered by"
   },
   "lang": {
     "label": "Language",
@@ -64,6 +65,8 @@
     "allSectors": "All sectors",
     "howItWorks": "How the examination works",
     "threeLenses": "Four vital systems, one examination",
+    "signature": "Competitive Intelligence for Healthcare",
+    "drivers": "Three reasons that bring the owner to the table",
     "forWhom": "Who it is for",
     "credentials": "Credentials",
     "services": "Services",

@@ -18,7 +18,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section className="border-b-4 border-gold bg-navy text-cream">
         <div className="container grid items-center gap-10 py-16 md:grid-cols-[1.3fr_1fr] md:py-24">
           <div>
-            <Eyebrow light>Estratégia · Mercado · Regulação · Pessoas</Eyebrow>
+            <Eyebrow light>{t("signature")}</Eyebrow>
             <H1 light>{c.home.heroTitle}</H1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-cream/85">{c.home.heroSub}</p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -40,6 +40,19 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <Eyebrow>{t("threeLenses")}</Eyebrow>
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
           {c.home.lenses.map((l, i) => <Card key={l.title} title={l.title} icon={lensIcons[i]}>{l.text}</Card>)}
+        </div>
+      </Section>
+
+      {/* O que leva o dono a mesa */}
+      <Section tone="white">
+        <Eyebrow>{t("drivers")}</Eyebrow>
+        <div className="grid gap-5 md:grid-cols-3">
+          {c.home.drivers.map((d) => (
+            <div key={d.title} className="rounded-card border border-navy/10 bg-paper p-6">
+              <h3 className="font-serif text-xl text-navy">{d.title}</h3>
+              <p className="mt-2 text-[15px] leading-relaxed text-ink">{d.text}</p>
+            </div>
+          ))}
         </div>
       </Section>
 

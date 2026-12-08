@@ -48,7 +48,14 @@ export default function Footer() {
       <div className="border-t border-cream/15">
         <div className="container flex flex-col gap-2 py-5 text-xs text-cream/60 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} {BRAND}. {t("rights")}</p>
-          <p className="max-w-xl">{t("disclaimer")}</p>
+          <p className="max-w-lg">{t("disclaimer")}</p>
+          <p className="flex items-center gap-2">
+            <span>{t("poweredBy")}</span>
+            <a href="https://giiinga.com.br" target="_blank" rel="noopener" className="flex items-center gap-1.5 text-cream/80 hover:text-gold">
+              <Image src="/giiinga-symbol.svg" alt="Giiinga" width={16} height={16} className="h-4 w-4" />
+              <span>Giiinga</span>
+            </a>
+          </p>
         </div>
       </div>
     </footer>
