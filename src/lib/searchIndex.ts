@@ -27,6 +27,18 @@ export function buildIndex(locale: Locale): SearchDoc[] {
 
 const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
+// Palavras interrogativas e de ligacao nos tres idiomas: nao contam como assunto.
+const STOP = new Set(["qual","quais","quanto","quantos","quanta","quantas","quando","onde","como","porque","por que","sobre","para","pelo","pela","voces","voce","minha","meus","minhas","meu","isso","esse","essa","deve","pode","posso","preciso","quero","what","which","when","where","how","does","your","their","about","there","that","this","with","cual","cuales","cuando","donde","como","sobre","para","puede","debo","quiero"]);
+
+// O assistente so responde com o conteudo do site: se uma palavra distintiva da pergunta
+// nao existe em nenhum documento do indice, o assunto nao esta publicado aqui.
+export function corpusCovers(docs: SearchDoc[], q: string) {
+  const corpus = norm(docs.map((d) => `${d.title} ${d.text}`).join(" "));
+  const terms = norm(q).split(/[^a-z0-9]+/).filter((t) => t.length >= 6 && !STOP.has(t));
+  if (!terms.length) return true;
+  return terms.every((t) => corpus.includes(t.slice(0, Math.max(6, t.length - 2))));
+}
+
 export function search(docs: SearchDoc[], q: string, limit = 8) {
   const terms = norm(q).split(/\s+/).filter((t) => t.length > 1);
   if (!terms.length) return [];
@@ -40,7 +52,7 @@ export function search(docs: SearchDoc[], q: string, limit = 8) {
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score)
     .slice(0, limit)
-    .map(({ d }) => ({ ...d, text: snippet(d.text, terms) }));
+    .map(({ d, score }) => ({ ...d, score, text: snippet(d.text, terms) }));
 }
 
 function snippet(text: string, terms: string[]) {
