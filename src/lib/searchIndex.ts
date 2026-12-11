@@ -12,7 +12,7 @@ export function buildIndex(locale: Locale): SearchDoc[] {
   const docs: SearchDoc[] = [];
   docs.push({ kind: "page", title: c.home.heroTitle, text: [c.home.heroSub, ...c.home.lenses.map((l) => `${l.title}: ${l.text}`), ...c.home.moves.map((m) => `${m.title}: ${m.text}`), c.home.forWhom].join(" "), href: P("/") });
   docs.push({ kind: "page", title: c.consultant.title, text: [c.consultant.intro, ...c.consultant.legal.items, ...c.consultant.management.items, ...c.about.bio].join(" "), href: P("/sobre") });
-  for (const s of c.services.items) docs.push({ kind: "service", title: s.name, text: `${s.question} ${s.deliverable} ${s.detail} ${s.timeline}`, href: `${P("/servicos")}#${s.slug}` });
+  for (const s of c.services.items) docs.push({ kind: "service", title: s.name, text: `${s.question} ${s.deliverable} ${s.detail} ${s.timeline} ${s.measures.join(". ")} ${s.inputs.join(". ")}`, href: P({ pathname: "/servicos/[slug]", params: { slug: s.slug } }) });
   for (const s of c.sectors.items) docs.push({ kind: "sector", title: s.name, text: `${s.headline} ${s.analyse.join(". ")} ${s.outcome}`, href: P({ pathname: "/segmentos/[slug]", params: { slug: s.slug } }) });
   docs.push({ kind: "page", title: c.method.title, text: [c.method.intro, ...c.method.families.map((f) => `${f.name}: ${f.fronts.join(", ")}`), ...c.method.rules, c.method.note].join(" "), href: P("/metodo") });
   docs.push({ kind: "page", title: c.people.title, text: [c.people.intro, ...c.people.items.map((i) => `${i.title}: ${i.text} ${i.bullets.join(", ")}`), c.people.note].join(" "), href: `${P("/servicos")}#pessoas` });

@@ -40,7 +40,7 @@ export const Icons = {
 export type IconName = keyof typeof Icons;
 export const lensIcons: IconName[] = ["regulation", "market", "marketing", "people"];
 export const moveIcons: IconName[] = ["see", "unlock", "grow"];
-export const serviceIcons: IconName[] = ["express", "dd360", "plan", "steer", "readiness", "orgassess", "nr1"];
+export const serviceIcons: IconName[] = ["dd360", "market", "express", "regulation", "plan", "sparkles", "ma", "orgassess", "steer"];
 export const peopleIcons: IconName[] = ["nr1", "orgassess", "plan", "people"];
 export function IconBadge({ name, tone = "gold", size = "md" }: { name: IconName; tone?: "gold" | "oliva" | "cream"; size?: "md" | "lg" }) {
   const I = Icons[name];

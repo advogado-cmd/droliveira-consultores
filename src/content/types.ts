@@ -4,12 +4,17 @@
 export type Faq = { q: string; a: string };
 
 export type Service = {
-  slug: string;
+  slug: string; // slug localizado da URL
+  key: string; // chave estavel entre idiomas (hreflang e seletor de idioma)
   name: string;
-  question: string;
-  deliverable: string;
+  question: string; // a dor do cliente, em uma frase
+  deliverable: string; // o entregavel do produto
   timeline: string;
   detail: string;
+  measures: string[]; // o que o produto mede ou apura
+  inputs: string[]; // o que a empresa precisa fornecer
+  metaTitle: string;
+  metaDescription: string;
 };
 
 export type Sector = {
@@ -83,7 +88,7 @@ export type SiteContent = {
     finalSub: string;
     finalCta: string;
   };
-  services: { metaTitle: string; metaDescription: string; title: string; intro: string; items: Service[]; faq: Faq[] };
+  services: { metaTitle: string; metaDescription: string; title: string; intro: string; inputsNote: string; items: Service[]; faq: Faq[] };
   sectors: { metaTitle: string; metaDescription: string; title: string; intro: string; items: Sector[] };
   method: { metaTitle: string; metaDescription: string; title: string; intro: string; families: { name: string; fronts: string[] }[]; rules: string[]; note: string };
   about: { metaTitle: string; metaDescription: string; title: string; name: string; bio: string[]; credentials: string[]; network: string; sections: { title: string; items: string[] }[] };
