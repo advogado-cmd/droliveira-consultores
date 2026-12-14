@@ -3,12 +3,12 @@ import type { ComponentProps } from "react";
 import { IconBadge, type IconName } from "./icons";
 
 export function Section({ children, className = "", tone = "paper" }: { children: React.ReactNode; className?: string; tone?: "paper" | "cream" | "navy" | "white" }) {
-  const bg = { paper: "bg-surface", cream: "bg-canvas", navy: "bg-graphite-900 text-canvas", white: "bg-white" }[tone];
+  const bg = { paper: "bg-surface", cream: "bg-canvas", navy: "bg-brand-900 text-canvas", white: "bg-white" }[tone];
   return <section className={`${bg} py-16 md:py-20 ${className}`}><div className="container">{children}</div></section>;
 }
 
 export function Eyebrow({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
-  return <p className={`mb-3 text-xs font-medium uppercase tracking-[0.14em] ${light ? "text-copper" : "text-brand-900"}`}>{children}</p>;
+  return <p className={`mb-3 text-xs font-medium uppercase tracking-[0.14em] ${light ? "text-copper" : "text-brand-600"}`}>{children}</p>;
 }
 
 export function H1({ children, light = false }: { children: React.ReactNode; light?: boolean }) {

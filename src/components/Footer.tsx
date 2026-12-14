@@ -10,7 +10,7 @@ export default function Footer() {
   const t = useTranslations("footer");
   const n = useTranslations("nav");
   return (
-    <footer className="mt-20 border-t-4 border-copper bg-graphite-900 pb-16 text-canvas lg:pb-0">
+    <footer className="mt-20 border-t-4 border-copper bg-graphite-950 pb-16 text-canvas lg:pb-0">
       <div className="container grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <BrandLogo variant="dark" className="h-11 w-auto" />

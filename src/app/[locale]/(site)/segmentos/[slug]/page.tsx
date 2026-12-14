@@ -26,7 +26,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const ld = { "@context": "https://schema.org", "@type": "Service", name: s.metaTitle, serviceType: "Business consulting", provider: { "@type": "Organization", name: BRAND }, areaServed: "BR", description: s.metaDescription };
   return (
     <>
-      <section className="border-b-4 border-copper bg-graphite-900 text-canvas">
+      <section className="border-b-4 border-copper bg-brand-900 text-canvas">
         <div className="container grid gap-10 py-16 md:grid-cols-[1.4fr_1fr] md:items-center md:py-20">
           <div>
             <nav aria-label="Breadcrumb" className="mb-4 text-sm text-canvas/70"><Link href="/segmentos" className="hover:text-copper">{c.sectors.title}</Link> <span aria-hidden="true">/</span> {s.name}</nav>

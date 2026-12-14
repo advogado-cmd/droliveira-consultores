@@ -16,7 +16,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       {/* Hero */}
-      <section className="border-b-4 border-copper bg-graphite-900 text-canvas">
+      <section className="border-b-4 border-copper bg-brand-900 text-canvas">
         <div className="container grid items-center gap-10 py-16 md:grid-cols-[1.3fr_1fr] md:py-24">
           <div>
             <Eyebrow light>{t("signature")}</Eyebrow>
@@ -28,7 +28,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
           </div>
           <div className="hidden md:block">
-            <div className="rounded-card border border-canvas/15 bg-graphite-800/60 p-6 shadow-2xl">
+            <div className="rounded-card border border-canvas/15 bg-graphite-900/80 p-6 shadow-2xl">
               <p className="font-mono text-xs uppercase tracking-[0.18em] text-copper">{d("title")}</p>
               <dl className="mt-5 grid gap-4">
                 <div className="flex items-baseline justify-between gap-4 border-b border-canvas/10 pb-3">

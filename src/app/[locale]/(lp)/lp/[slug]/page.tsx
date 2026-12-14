@@ -26,7 +26,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
   const t = await getTranslations("common");
   return (
     <>
-      <section className="border-b-4 border-copper bg-graphite-900 text-canvas">
+      <section className="border-b-4 border-copper bg-brand-900 text-canvas">
         <div className="container grid gap-10 py-14 md:grid-cols-[1.3fr_1fr] md:items-start md:py-20">
           <div>
             <div className="mb-3"><IconBadge name={lp.sectorKey} tone="cream" size="lg" /></div>

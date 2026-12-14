@@ -19,7 +19,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const c = getContent(locale); const t = await getTranslations("nav"); const tc = await getTranslations("common");
   return (
     <>
-      <section className="border-b-4 border-copper bg-graphite-900 text-canvas">
+      <section className="border-b-4 border-copper bg-brand-900 text-canvas">
         <div className="container grid gap-10 py-16 md:grid-cols-[1.4fr_1fr] md:items-center md:py-24">
           <div>
             <div className="mb-3"><IconBadge name="ma" tone="cream" size="lg" /></div>
