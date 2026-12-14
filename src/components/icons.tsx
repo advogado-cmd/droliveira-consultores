@@ -44,6 +44,6 @@ export const serviceIcons: IconName[] = ["dd360", "market", "express", "regulati
 export const peopleIcons: IconName[] = ["nr1", "orgassess", "plan", "people"];
 export function IconBadge({ name, tone = "gold", size = "md" }: { name: IconName; tone?: "gold" | "oliva" | "cream"; size?: "md" | "lg" }) {
   const I = Icons[name];
-  const cls = { gold: "bg-gold/20 text-gold-600", oliva: "bg-oliva/15 text-oliva-700", cream: "bg-cream/15 text-gold" }[tone];
+  const cls = { gold: "bg-copper/20 text-copper-600", oliva: "bg-brand-600/15 text-brand-900", cream: "bg-canvas/15 text-copper" }[tone];
   return <span className={`inline-flex shrink-0 items-center justify-center rounded-card ${size === "lg" ? "h-14 w-14" : "h-11 w-11"} ${cls}`}><I className={size === "lg" ? "h-7 w-7" : "h-6 w-6"} /></span>;
 }

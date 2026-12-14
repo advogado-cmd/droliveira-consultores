@@ -20,7 +20,7 @@ Abra http://localhost:3000 — a raiz redireciona para `/pt`.
 - `src/app/[locale]/…` — páginas: home, serviços, segmentos (hub + 5), método, sobre, investidores, contato, privacidade, cookies, termos.
 - `src/app/api/contact/route.ts` — formulário → e-mail via Resend (honeypot + validação).
 - `src/app/sitemap.ts` e `robots.ts` — sitemap com hreflang por URL; `opengraph-image.tsx` — imagem OG gerada.
-- `public/brand/` — marca oficial (kit "Manual e Marcas", versão D4): `logo-navy.png/.svg`, `logo-clara.png`, `emblema.png/.svg`, `avatar.png`; favicons em `src/app/icon.png` e `src/app/apple-icon.png`. `public/consultor.jpg` — retrato do consultor.
+- `public/brand/` — marca vetorial (`marca-dro-consultores.svg`, `simbolo-dro.svg`); o cabeçalho e o rodapé usam o componente `src/components/BrandLogo.tsx`; favicons em `src/app/icon.png` e `src/app/apple-icon.png`. `public/consultor.jpg` — retrato do consultor.
 
 ## Recursos
 
@@ -62,4 +62,4 @@ Push na `main` dispara o build na Vercel. Build: `next build`. Rollback: Vercel 
 
 ## Conformidade
 
-O site não menciona serviços jurídicos, OAB ou o escritório de advocacia. Termos, privacidade e cookies em `src/content/*.ts` (`legal`). Itens marcados `[A CONFIRMAR]` aguardam dados do titular.
+O site não se apresenta como serviço jurídico nem cita conselho profissional ou banca de advocacia. A página /escopo-e-independencia declara a fronteira de escopo. Termos, privacidade e cookies em `src/content/*.ts` (`legal`). Dados corporativos centralizados em `src/lib/company.ts`.

@@ -15,11 +15,14 @@
     "search": "Search",
     "ai": "Ask the AI",
     "client": "Client area",
-    "ma": "Mergers & acquisitions"
+    "ma": "M&A",
+    "partners": "Partners",
+    "scope": "Scope and independence",
+    "accountants": "For accountants"
   },
   "footer": {
     "tagline": "Audit and competitive intelligence for healthcare operations.",
-    "cities": "São Paulo · Recife · Belém",
+    "cities": "São Paulo · Recife · Brazil and Latin America",
     "legal": "Legal",
     "privacy": "Privacy",
     "cookies": "Cookies",
@@ -54,7 +57,15 @@
     "sending": "Sending…",
     "ok": "Message received. We reply within one business day.",
     "err": "Could not send. Please try WhatsApp or e-mail.",
-    "select": "Select"
+    "select": "Select",
+    "origin": "How did you hear about us?",
+    "origin_google": "Google or an AI answer",
+    "origin_linkedin": "LinkedIn",
+    "origin_accountant": "Partner accountant",
+    "origin_event": "Event or podcast",
+    "origin_partner": "Partner (Telepat.IA, Carliane or Giiinga)",
+    "origin_referral": "Referral",
+    "origin_other": "Other"
   },
   "common": {
     "readMore": "See details",
@@ -77,7 +88,8 @@
     "products": "Products",
     "allProducts": "All products",
     "whatWeMeasure": "What we measure",
-    "inputs": "What we need from you"
+    "inputs": "What we need from you",
+    "price": "Investment"
   },
   "search": {
     "title": "Search the site",
@@ -164,5 +176,15 @@
     "next": "Request an Express Due Diligence",
     "consent": "I authorise sending the material and content on management and regulation in the sector, under the",
     "back": "Back to the site"
+  },
+  "dash": {
+    "title": "DRO 360 Matrix",
+    "matrix": "4 families × 14 fronts",
+    "invoices": "5 years of e-invoices cross-checked",
+    "delivery": "Delivered in 7 to 10 business days",
+    "benchmark": "Sector benchmark",
+    "denials": "initial denial rate",
+    "days": "days to payment",
+    "source": "ANAHP 2025/2026 references · verify before citing"
   }
 }

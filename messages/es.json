@@ -15,11 +15,14 @@
     "search": "Buscar",
     "ai": "Pregunte a la IA",
     "client": "Área del cliente",
-    "ma": "Fusiones y adquisiciones"
+    "ma": "M&A",
+    "partners": "Socios",
+    "scope": "Alcance e independencia",
+    "accountants": "Para contadores"
   },
   "footer": {
     "tagline": "Auditoría e inteligencia competitiva para operaciones de salud.",
-    "cities": "São Paulo · Recife · Belém",
+    "cities": "São Paulo · Recife · Brasil y América Latina",
     "legal": "Legal",
     "privacy": "Privacidad",
     "cookies": "Cookies",
@@ -54,7 +57,15 @@
     "sending": "Enviando…",
     "ok": "Recibimos su mensaje. Respondemos en un día hábil.",
     "err": "No se pudo enviar. Intente por WhatsApp o e-mail.",
-    "select": "Seleccione"
+    "select": "Seleccione",
+    "origin": "¿Cómo nos conoció?",
+    "origin_google": "Google o respuesta de IA",
+    "origin_linkedin": "LinkedIn",
+    "origin_accountant": "Contador socio",
+    "origin_event": "Evento o podcast",
+    "origin_partner": "Socio (Telepat.IA, Carliane o Giiinga)",
+    "origin_referral": "Recomendación",
+    "origin_other": "Otro"
   },
   "common": {
     "readMore": "Ver detalles",
@@ -77,7 +88,8 @@
     "products": "Productos",
     "allProducts": "Todos los productos",
     "whatWeMeasure": "Qué medimos",
-    "inputs": "Qué necesitamos recibir"
+    "inputs": "Qué necesitamos recibir",
+    "price": "Inversión"
   },
   "search": {
     "title": "Buscar en el sitio",
@@ -164,5 +176,15 @@
     "next": "Solicitar Due Diligence Express",
     "consent": "Autorizo el envío del material y de contenido sobre gestión y regulación del sector, según la",
     "back": "Volver al sitio"
+  },
+  "dash": {
+    "title": "Matriz DRO 360",
+    "matrix": "4 familias × 14 frentes",
+    "invoices": "5 años de facturas cruzadas",
+    "delivery": "Entrega en 7 a 10 días hábiles",
+    "benchmark": "Benchmark del sector",
+    "denials": "glosa inicial",
+    "days": "días para cobrar",
+    "source": "Referencias ANAHP 2025/2026 · verificar antes de citar"
   }
 }

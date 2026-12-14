@@ -7,7 +7,7 @@ import { Section, H1 } from "@/components/ui";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params; const c = getContent(locale);
-  return { title: c.legal.terms.title, robots: { index: false }, alternates: buildAlternates(locale as Locale, { pathname: "/termos" }) };
+  return { title: c.legal.terms.title, description: c.legal.terms.metaDescription, alternates: buildAlternates(locale as Locale, { pathname: "/termos" }) };
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {

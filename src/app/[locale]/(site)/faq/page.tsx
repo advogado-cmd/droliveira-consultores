@@ -18,10 +18,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     <Section tone="paper">
       <Eyebrow>FAQ</Eyebrow>
       <H1>{t("title")}</H1>
-      <p className="mt-3 max-w-prose text-slate">{t("intro")}</p>
-      <dl className="mt-8 divide-y divide-navy/10 rounded-card border border-navy/10 bg-white px-6">
+      <p className="mt-3 max-w-prose text-muted">{t("intro")}</p>
+      <dl className="mt-8 divide-y divide-brand/10 rounded-card border border-brand/10 bg-white px-6">
         {items.map((f) => (
-          <div key={f.q} className="py-5"><dt className="font-medium text-navy">{f.q}</dt><dd className="mt-1 max-w-prose text-[15px]">{f.a}</dd></div>
+          <div key={f.q} className="py-5"><dt className="font-medium text-brand">{f.q}</dt><dd className="mt-1 max-w-prose text-[15px]">{f.a}</dd></div>
         ))}
       </dl>
       <div className="mt-8 flex flex-wrap gap-3"><ButtonLink href="/ia" variant="secondary">IA →</ButtonLink><ButtonLink href="/contato">{c.home.ctaPrimary}</ButtonLink></div>

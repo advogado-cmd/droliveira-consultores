@@ -20,16 +20,16 @@ export default async function Page({ params, searchParams }: { params: Promise<{
       <Eyebrow>{t("results")}</Eyebrow>
       <H1>{t("title")}</H1>
       <form action="" method="get" className="mt-6 flex max-w-xl gap-2">
-        <input name="q" defaultValue={q} placeholder={t("placeholder")} className="w-full rounded-field border border-navy/25 bg-white px-3 py-2.5" aria-label={t("title")} />
-        <button className="rounded bg-gold px-4 py-2 font-medium text-navy">→</button>
+        <input name="q" defaultValue={q} placeholder={t("placeholder")} className="w-full rounded-field border border-brand/25 bg-white px-3 py-2.5" aria-label={t("title")} />
+        <button className="rounded bg-copper px-4 py-2 font-semibold text-white">→</button>
       </form>
-      {q && res.length === 0 && <p className="mt-6 text-slate">{t("none")} “{q}”.</p>}
+      {q && res.length === 0 && <p className="mt-6 text-muted">{t("none")} “{q}”.</p>}
       <ul className="mt-8 grid gap-3">
         {res.map((r) => (
-          <li key={r.href + r.title}><a href={r.href} className="block rounded-card border border-navy/10 bg-white p-4 hover:border-gold"><span className="text-[11px] uppercase tracking-wider text-oliva-700">{r.kind}</span><span className="block font-medium text-navy">{r.title}</span><span className="block text-sm text-slate">{r.text}</span></a></li>
+          <li key={r.href + r.title}><a href={r.href} className="block rounded-card border border-brand/10 bg-white p-4 hover:border-copper"><span className="text-[11px] uppercase tracking-wider text-brand-900">{r.kind}</span><span className="block font-medium text-brand">{r.title}</span><span className="block text-sm text-muted">{r.text}</span></a></li>
         ))}
       </ul>
-      {q && <Link href={{ pathname: "/ia", query: { q } }} className="mt-8 inline-block rounded border border-gold/60 bg-white px-4 py-2 text-sm font-medium text-navy">{t("ai")} →</Link>}
+      {q && <Link href={{ pathname: "/ia", query: { q } }} className="mt-8 inline-block rounded border border-copper/60 bg-white px-4 py-2 text-sm font-medium text-brand">{t("ai")} →</Link>}
     </Section>
   );
 }

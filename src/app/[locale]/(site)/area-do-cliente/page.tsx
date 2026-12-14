@@ -19,7 +19,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     <Section tone="paper">
       <Eyebrow>{t("title")}</Eyebrow>
       <H1>{t("title")}</H1>
-      <p className="mt-3 max-w-prose text-slate">{t("intro")}</p>
+      <p className="mt-3 max-w-prose text-muted">{t("intro")}</p>
       <div className="mt-8"><ClientLogin mode="cliente" /></div>
     </Section>
   );

@@ -26,10 +26,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const ld = { "@context": "https://schema.org", "@type": "Service", name: s.metaTitle, serviceType: "Business consulting", provider: { "@type": "Organization", name: BRAND }, areaServed: "BR", description: s.metaDescription };
   return (
     <>
-      <section className="border-b-4 border-gold bg-navy text-cream">
+      <section className="border-b-4 border-copper bg-graphite-900 text-canvas">
         <div className="container grid gap-10 py-16 md:grid-cols-[1.4fr_1fr] md:items-center md:py-20">
           <div>
-            <nav aria-label="Breadcrumb" className="mb-4 text-sm text-cream/70"><Link href="/segmentos" className="hover:text-gold">{c.sectors.title}</Link> <span aria-hidden="true">/</span> {s.name}</nav>
+            <nav aria-label="Breadcrumb" className="mb-4 text-sm text-canvas/70"><Link href="/segmentos" className="hover:text-copper">{c.sectors.title}</Link> <span aria-hidden="true">/</span> {s.name}</nav>
             <div className="mb-3"><IconBadge name={s.key} tone="cream" size="lg" /></div>
             <Eyebrow light>{s.name}</Eyebrow>
             <H1 light>{s.headline}</H1>
@@ -42,12 +42,12 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           <div>
             <H2>{t("whatWeAnalyse")}</H2>
             <ul className="mt-5 grid gap-3">
-              {s.analyse.map((a) => <li key={a} className="flex gap-3 rounded-card border border-navy/10 bg-white p-4 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-oliva" />{a}</li>)}
+              {s.analyse.map((a) => <li key={a} className="flex gap-3 rounded-card border border-brand/10 bg-white p-4 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-brand-600" />{a}</li>)}
             </ul>
           </div>
-          <div className="rounded-card border-l-4 border-gold bg-white p-6">
-            <p className="text-xs font-medium uppercase tracking-wider text-slate">{t("outcome")}</p>
-            <p className="mt-2 font-serif text-xl text-navy">{s.outcome}</p>
+          <div className="rounded-card border-l-4 border-copper bg-white p-6">
+            <p className="text-xs font-medium uppercase tracking-wider text-muted">{t("outcome")}</p>
+            <p className="mt-2 font-display text-xl text-brand">{s.outcome}</p>
             <div className="mt-6"><ButtonLink href="/contato">{c.home.ctaPrimary}</ButtonLink></div>
           </div>
         </div>

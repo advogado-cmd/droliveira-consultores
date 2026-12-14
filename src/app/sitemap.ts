@@ -5,7 +5,7 @@ import { allSectorParams, sectorSlugFor, allServiceParams, serviceSlugFor, getCo
 import { listPosts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
-const staticRoutes = ["/", "/servicos", "/segmentos", "/metodo", "/sobre", "/investidores", "/contato", "/faq", "/blog", "/ia", "/fusoes-e-aquisicoes"] as const satisfies readonly AppPathname[];
+const staticRoutes = ["/", "/servicos", "/segmentos", "/metodo", "/sobre", "/investidores", "/contato", "/faq", "/blog", "/ia", "/fusoes-e-aquisicoes", "/parceiros", "/escopo-e-independencia", "/para-contadores", "/privacidade", "/termos", "/cookies"] as const satisfies readonly AppPathname[];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];

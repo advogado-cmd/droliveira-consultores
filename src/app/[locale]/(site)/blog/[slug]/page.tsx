@@ -24,13 +24,13 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const t = await getTranslations("blog"); const c = getContent(locale);
   return (
     <article className="container py-14">
-      <Link href="/blog" className="text-sm text-gold-600">← {t("back")}</Link>
-      <p className="mt-6 text-xs uppercase tracking-wider text-oliva-700">{p.sector} · {new Date(p.date).toLocaleDateString(locale === "pt" ? "pt-BR" : locale)} · {p.minutes} {t("minutes")}</p>
-      <h1 className="mt-2 max-w-3xl font-serif text-4xl leading-tight text-navy" style={{ textWrap: "balance" }}>{p.title}</h1>
-      <p className="mt-3 max-w-prose text-lg text-slate">{p.description}</p>
-      <p className="mt-2 text-sm text-slate">{t("by")} {p.author}</p>
+      <Link href="/blog" className="text-sm text-copper-600">← {t("back")}</Link>
+      <p className="mt-6 text-xs uppercase tracking-wider text-brand-900">{p.sector} · {new Date(p.date).toLocaleDateString(locale === "pt" ? "pt-BR" : locale)} · {p.minutes} {t("minutes")}</p>
+      <h1 className="mt-2 max-w-3xl font-display text-4xl leading-tight text-brand" style={{ textWrap: "balance" }}>{p.title}</h1>
+      <p className="mt-3 max-w-prose text-lg text-muted">{p.description}</p>
+      <p className="mt-2 text-sm text-muted">{t("by")} {p.author}</p>
       <div className="mt-8 max-w-3xl"><ImageFrame brief={c.images.blog} src={PHOTOS.blog} alt="" ratio="21/9" /></div>
-      <div className="prose-dro mt-8 max-w-prose text-[17px] leading-relaxed [&_h2]:mt-8 [&_h2]:font-serif [&_h2]:text-2xl [&_h2]:text-navy [&_p]:mt-4 [&_em]:text-slate [&_a]:text-gold-600" dangerouslySetInnerHTML={{ __html: p.html }} />
+      <div className="prose-dro mt-8 max-w-prose text-[17px] leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:text-brand [&_p]:mt-4 [&_em]:text-muted [&_a]:text-copper-600" dangerouslySetInnerHTML={{ __html: p.html }} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description, datePublished: p.date, author: { "@type": "Person", name: p.author }, publisher: { "@type": "Organization", name: BRAND, url: SITE_URL } }} />
     </article>
   );

@@ -24,12 +24,12 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div>
           <Eyebrow>{t("contact")}</Eyebrow>
           <H1>{c.contact.title}</H1>
-          <p className="mt-4 max-w-prose text-slate">{c.contact.intro}</p>
-          <p className="mt-6 text-sm text-slate">{c.contact.cities}</p>
-          <div className="mt-4 flex flex-wrap gap-3">{WHATSAPP && <a href={whatsappHref("Olá")} target="_blank" rel="noopener" className="inline-block rounded border border-navy-500 px-4 py-2 text-sm font-medium text-navy hover:bg-cream">WhatsApp {c.contact.phone}</a>}<a href={`mailto:${c.contact.email}`} className="inline-block rounded border border-navy-500 px-4 py-2 text-sm font-medium text-navy hover:bg-cream">{c.contact.email}</a></div>
+          <p className="mt-4 max-w-prose text-muted">{c.contact.intro}</p>
+          <p className="mt-6 text-sm text-muted">{c.contact.cities}</p>
+          <div className="mt-4 flex flex-wrap gap-3">{WHATSAPP && <a href={whatsappHref("Olá")} target="_blank" rel="noopener" className="inline-block rounded border border-graphite-800 px-4 py-2 text-sm font-medium text-brand hover:bg-canvas">WhatsApp {c.contact.phone}</a>}<a href={`mailto:${c.contact.email}`} className="inline-block rounded border border-graphite-800 px-4 py-2 text-sm font-medium text-brand hover:bg-canvas">{c.contact.email}</a></div>
           <div className="mt-8"><ImageFrame brief={c.images.contact} src={PHOTOS.contact} alt="" ratio="4/3" /></div>
         </div>
-        <div className="rounded-card border border-navy/10 bg-white p-6 md:p-8" id="contato">
+        <div className="rounded-card border border-brand/10 bg-white p-6 md:p-8" id="contato">
           <ContactForm sectors={c.contact.sectorOptions} />
         </div>
       </div>

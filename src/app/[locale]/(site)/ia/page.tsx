@@ -17,9 +17,9 @@ export default async function Page({ params, searchParams }: { params: Promise<{
     <Section tone="paper">
       <Eyebrow>IA</Eyebrow>
       <H1>{t("title")}</H1>
-      <p className="mt-3 max-w-prose text-slate">{t("intro")}</p>
+      <p className="mt-3 max-w-prose text-muted">{t("intro")}</p>
       <div className="mt-8 max-w-3xl"><AiChat initial={q} /></div>
-      <p className="mt-6 max-w-prose text-xs text-slate">{t("disclaimer")}</p>
+      <p className="mt-6 max-w-prose text-xs text-muted">{t("disclaimer")}</p>
     </Section>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Roboto, Roboto_Serif } from "next/font/google";
+import { Plus_Jakarta_Sans, Inter, JetBrains_Mono } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -7,13 +7,15 @@ import { routing, type Locale } from "@/i18n/routing";
 import { getContent } from "@/lib/content";
 import { buildAlternates, ogLocaleFor } from "@/lib/seo";
 import { SITE_URL, BRAND, CONSULTANT } from "@/lib/site";
+import { COMPANY } from "@/lib/company";
 import CookieBanner from "@/components/CookieBanner";
 import { SearchProvider } from "@/components/SearchDialog";
 import { JsonLd } from "@/components/ui";
 import "../globals.css";
 
-const sans = Roboto({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-sans", display: "swap" });
-const serif = Roboto_Serif({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-serif", display: "swap" });
+const display = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-display", display: "swap" });
+const sans = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-mono", display: "swap" });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -45,19 +47,22 @@ export default async function LocaleLayout({ children, params }: { children: Rea
     "@type": "ProfessionalService",
     name: BRAND,
     url: SITE_URL,
-    logo: `${SITE_URL}/brand/logo-navy.png`,
+    logo: `${SITE_URL}/brand/marca-dro-consultores.svg`,
+    image: `${SITE_URL}/opengraph-image`,
+    telephone: COMPANY.phone,
+    email: COMPANY.email,
+    sameAs: [COMPANY.linkedin],
     areaServed: "BR",
     founder: { "@type": "Person", name: CONSULTANT },
     knowsAbout: ["Healthcare management consulting", "Due diligence", "Regulatory compliance mapping", "Business strategy"],
     address: [
       { "@type": "PostalAddress", addressLocality: "São Paulo", addressRegion: "SP", addressCountry: "BR" },
       { "@type": "PostalAddress", addressLocality: "Recife", addressRegion: "PE", addressCountry: "BR" },
-      { "@type": "PostalAddress", addressLocality: "Belém", addressRegion: "PA", addressCountry: "BR" },
     ],
   };
 
   return (
-    <html lang={locale === "pt" ? "pt-BR" : locale} className={`${sans.variable} ${serif.variable}`}>
+    <html lang={locale === "pt" ? "pt-BR" : locale} className={`${display.variable} ${sans.variable} ${mono.variable}`}>
       <body className="font-sans">
         <NextIntlClientProvider>
           <SearchProvider>

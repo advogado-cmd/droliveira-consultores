@@ -18,19 +18,19 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const c = getContent(locale); const t = await getTranslations("nav"); const tc = await getTranslations("common");
   return (
     <>
-      <section className="border-b-4 border-gold bg-navy text-cream">
+      <section className="border-b-4 border-copper bg-graphite-900 text-canvas">
         <div className="container grid gap-10 py-16 md:grid-cols-[1.4fr_1fr] md:items-center md:py-24">
           <div>
             <Eyebrow light>{t("investors")}</Eyebrow>
             <H1 light>{c.investors.title}</H1>
-            <p className="mt-5 max-w-2xl text-lg text-cream/85">{c.investors.intro}</p>
+            <p className="mt-5 max-w-2xl text-lg text-canvas/85">{c.investors.intro}</p>
           </div>
           <ImageFrame brief={c.images.investors} src={PHOTOS.investors} alt="" ratio="4/3" tone="dark" />
         </div>
       </section>
       <Section tone="paper">
         <ul className="grid gap-3 md:grid-cols-2">
-          {c.investors.points.map((p) => <li key={p} className="flex gap-3 rounded-card border border-navy/10 bg-white p-5"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-oliva" />{p}</li>)}
+          {c.investors.points.map((p) => <li key={p} className="flex gap-3 rounded-card border border-brand/10 bg-white p-5"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-brand-600" />{p}</li>)}
         </ul>
         <div className="mt-8"><ButtonLink href="/contato">{c.investors.cta}</ButtonLink></div>
       </Section>

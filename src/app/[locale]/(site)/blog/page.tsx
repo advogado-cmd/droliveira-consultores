@@ -20,14 +20,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     <Section tone="paper">
       <Eyebrow>Blog</Eyebrow>
       <H1>{t("title")}</H1>
-      <p className="mt-3 max-w-prose text-slate">{t("intro")}</p>
+      <p className="mt-3 max-w-prose text-muted">{t("intro")}</p>
       <ul className="mt-8 grid gap-5 md:grid-cols-2">
         {posts.map((p) => (
-          <li key={p.slug} className="rounded-card border border-navy/10 bg-white p-6">
-            <p className="text-xs uppercase tracking-wider text-oliva-700">{p.sector} · {new Date(p.date).toLocaleDateString(locale === "pt" ? "pt-BR" : locale)} · {p.minutes} {t("minutes")}</p>
-            <h2 className="mt-2 font-serif text-2xl text-navy"><Link href={{ pathname: "/blog/[slug]", params: { slug: p.slug } }} className="hover:text-gold-600">{p.title}</Link></h2>
+          <li key={p.slug} className="rounded-card border border-brand/10 bg-white p-6">
+            <p className="text-xs uppercase tracking-wider text-brand-900">{p.sector} · {new Date(p.date).toLocaleDateString(locale === "pt" ? "pt-BR" : locale)} · {p.minutes} {t("minutes")}</p>
+            <h2 className="mt-2 font-display text-2xl text-brand"><Link href={{ pathname: "/blog/[slug]", params: { slug: p.slug } }} className="hover:text-copper-600">{p.title}</Link></h2>
             <p className="mt-2 text-[15px]">{p.description}</p>
-            <Link href={{ pathname: "/blog/[slug]", params: { slug: p.slug } }} className="mt-3 inline-block text-sm font-medium text-gold-600">{t("read")} →</Link>
+            <Link href={{ pathname: "/blog/[slug]", params: { slug: p.slug } }} className="mt-3 inline-block text-sm font-medium text-copper-600">{t("read")} →</Link>
           </li>
         ))}
       </ul>

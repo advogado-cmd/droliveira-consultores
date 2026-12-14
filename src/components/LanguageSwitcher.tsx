@@ -33,9 +33,9 @@ export default function LanguageSwitcher() {
   }
 
   return (
-    <label className="flex items-center gap-2 text-sm text-slate">
+    <label className="flex items-center gap-2 text-sm text-muted">
       <span className="sr-only">{t("label")}</span>
-      <select value={locale} onChange={(e) => change(e.target.value as Locale)} className="rounded-field border border-navy/20 bg-white px-2 py-1.5 text-sm text-navy focus:outline focus:outline-2 focus:outline-gold" aria-label={t("label")}>
+      <select value={locale} onChange={(e) => change(e.target.value as Locale)} className="rounded-field border border-brand/20 bg-white px-2 py-1.5 text-sm text-brand focus:outline focus:outline-2 focus:outline-copper" aria-label={t("label")}>
         {locales.map((l) => (
           <option key={l} value={l}>{l.toUpperCase()}</option>
         ))}

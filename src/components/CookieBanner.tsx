@@ -38,11 +38,11 @@ export default function CookieBanner() {
   }
   if (!show) return null;
   return (
-    <div role="dialog" aria-live="polite" aria-label="Cookies" className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-3xl rounded-card border border-navy/15 bg-white p-5 shadow-lg">
-      <p className="text-sm text-ink">{t("text")} <Link href="/cookies" className="text-gold-600 underline">{t("policy")}</Link></p>
+    <div role="dialog" aria-live="polite" aria-label="Cookies" className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-3xl rounded-card border border-brand/15 bg-white p-5 shadow-lg">
+      <p className="text-sm text-ink">{t("text")} <Link href="/cookies" className="text-copper-600 underline">{t("policy")}</Link></p>
       <div className="mt-4 flex flex-wrap gap-3">
-        <button onClick={() => decide("necessary")} className="rounded border border-navy-500 px-4 py-2 text-sm font-medium text-navy hover:bg-cream">{t("reject")}</button>
-        <button onClick={() => decide("all")} className="rounded bg-gold px-4 py-2 text-sm font-medium text-navy hover:bg-gold-600 hover:text-white">{t("accept")}</button>
+        <button onClick={() => decide("necessary")} className="rounded border border-graphite-800 px-4 py-2 text-sm font-medium text-brand hover:bg-canvas">{t("reject")}</button>
+        <button onClick={() => decide("all")} className="rounded bg-copper px-4 py-2 text-sm font-semibold text-white hover:bg-copper-600 hover:text-white">{t("accept")}</button>
       </div>
     </div>
   );

@@ -21,14 +21,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div><Eyebrow>{t("title")}</Eyebrow><H1>{t("welcome")}, {s!.nome}</H1></div>
         <LogoutButton path="/api/auth/logout" label={t("logout")} />
       </div>
-      <h2 className="mt-10 font-serif text-2xl text-navy">{t("yourReports")}</h2>
-      {arts.length === 0 && <p className="mt-3 text-slate">{t("none")}</p>}
+      <h2 className="mt-10 font-display text-2xl text-brand">{t("yourReports")}</h2>
+      {arts.length === 0 && <p className="mt-3 text-muted">{t("none")}</p>}
       <ul className="mt-4 grid gap-3 md:grid-cols-2">
         {arts.map((a) => (
-          <li key={a.id} className="rounded-card border border-navy/10 bg-white p-5">
-            <p className="font-medium text-navy">{a.titulo}</p>
-            <p className="mt-1 text-xs text-slate">{t("updated")} {new Date(a.atualizado_em).toLocaleDateString(locale === "pt" ? "pt-BR" : locale)}</p>
-            <a href={`/api/cliente/artifact/${a.id}`} target="_blank" rel="noopener" className="mt-3 inline-block rounded bg-gold px-4 py-2 text-sm font-medium text-navy">{t("open")} →</a>
+          <li key={a.id} className="rounded-card border border-brand/10 bg-white p-5">
+            <p className="font-medium text-brand">{a.titulo}</p>
+            <p className="mt-1 text-xs text-muted">{t("updated")} {new Date(a.atualizado_em).toLocaleDateString(locale === "pt" ? "pt-BR" : locale)}</p>
+            <a href={`/api/cliente/artifact/${a.id}`} target="_blank" rel="noopener" className="mt-3 inline-block rounded bg-copper px-4 py-2 text-sm font-semibold text-white">{t("open")} →</a>
           </li>
         ))}
       </ul>

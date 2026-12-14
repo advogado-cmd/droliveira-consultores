@@ -10,6 +10,7 @@ export type Service = {
   question: string; // a dor do cliente, em uma frase
   deliverable: string; // o entregavel do produto
   timeline: string;
+  price: string; // faixa orientativa, sempre fechada em proposta
   detail: string;
   measures: string[]; // o que o produto mede ou apura
   inputs: string[]; // o que a empresa precisa fornecer
@@ -94,7 +95,7 @@ export type SiteContent = {
   about: { metaTitle: string; metaDescription: string; title: string; name: string; bio: string[]; credentials: string[]; network: string; sections: { title: string; items: string[] }[] };
   investors: { metaTitle: string; metaDescription: string; title: string; intro: string; points: string[]; cta: string };
   contact: { metaTitle: string; metaDescription: string; title: string; intro: string; cities: string; phone: string; email: string; sectorOptions: string[] };
-  legal: { privacy: { title: string; body: string[] }; cookies: { title: string; body: string[] }; terms: { title: string; body: string[] } };
+  legal: { privacy: { metaDescription: string; title: string; body: string[] }; cookies: { metaDescription: string; title: string; body: string[] }; terms: { metaDescription: string; title: string; body: string[] } };
   faq: Faq[];
   faqAnalysis: Faq[];
   landings: Landing[];

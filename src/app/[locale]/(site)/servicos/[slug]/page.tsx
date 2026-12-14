@@ -49,16 +49,17 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="grid gap-8 md:grid-cols-[1.5fr_1fr] md:items-start">
           <div>
             <H1 light>{s.name}</H1>
-            <p className="mt-5 max-w-2xl text-lg italic text-cream/85">“{s.question}”</p>
-            <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-cream/90">{s.detail}</p>
+            <p className="mt-5 max-w-2xl text-lg italic text-canvas/85">“{s.question}”</p>
+            <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-canvas/90">{s.detail}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/contato">{c.home.ctaPrimary}</ButtonLink>
               <ButtonLink href="/metodo" variant="light">{c.home.ctaSecondary}</ButtonLink>
             </div>
           </div>
-          <dl className="grid gap-4 rounded-card border border-cream/20 bg-navy-500/40 p-6 text-cream">
-            <div><dt className="text-xs font-medium uppercase tracking-wider text-gold">{t("deliverable")}</dt><dd className="mt-1 text-[15px]">{s.deliverable}</dd></div>
-            <div><dt className="text-xs font-medium uppercase tracking-wider text-gold">{t("timeline")}</dt><dd className="mt-1 text-[15px] font-medium">{s.timeline}</dd></div>
+          <dl className="grid gap-4 rounded-card border border-canvas/20 bg-graphite-800/40 p-6 text-canvas">
+            <div><dt className="text-xs font-medium uppercase tracking-wider text-copper">{t("deliverable")}</dt><dd className="mt-1 text-[15px]">{s.deliverable}</dd></div>
+            <div><dt className="text-xs font-medium uppercase tracking-wider text-copper">{t("timeline")}</dt><dd className="mt-1 font-mono text-[15px] font-medium">{s.timeline}</dd></div>
+            <div><dt className="text-xs font-medium uppercase tracking-wider text-copper">{t("price")}</dt><dd className="mt-1 text-[15px]">{s.price}</dd></div>
           </dl>
         </div>
       </Section>
@@ -70,7 +71,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             <H2>{t("whatWeMeasure")}</H2>
             <ul className="mt-5 grid gap-2">
               {s.measures.map((m) => (
-                <li key={m} className="flex gap-3 rounded-card border border-navy/10 bg-white p-3 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-oliva" />{m}</li>
+                <li key={m} className="flex gap-3 rounded-card border border-brand/10 bg-white p-3 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-brand-600" />{m}</li>
               ))}
             </ul>
           </div>
@@ -78,10 +79,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             <H2>{t("inputs")}</H2>
             <ul className="mt-5 grid gap-2">
               {s.inputs.map((m) => (
-                <li key={m} className="flex gap-3 rounded-card border border-navy/10 bg-white p-3 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-gold-600" />{m}</li>
+                <li key={m} className="flex gap-3 rounded-card border border-brand/10 bg-white p-3 text-[15px]"><Icons.check className="mt-0.5 h-5 w-5 shrink-0 text-copper-600" />{m}</li>
               ))}
             </ul>
-            <p className="mt-4 text-sm text-slate">{c.services.inputsNote}</p>
+            <p className="mt-4 text-sm text-muted">{c.services.inputsNote}</p>
           </div>
         </div>
       </Section>
@@ -90,9 +91,9 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <Eyebrow>{t("howItWorks")}</Eyebrow>
         <div className="grid gap-5 md:grid-cols-3">
           {c.home.moves.map((m) => (
-            <div key={m.n} className="rounded-card border-l-4 border-oliva bg-white p-6">
-              <p className="font-serif text-3xl text-gold-600">{m.n}</p>
-              <h3 className="mt-1 font-serif text-xl text-navy">{m.title}</h3>
+            <div key={m.n} className="rounded-card border-l-4 border-brand-600 bg-white p-6">
+              <p className="font-display text-3xl text-copper-600">{m.n}</p>
+              <h3 className="mt-1 font-display text-xl text-brand">{m.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed">{m.text}</p>
             </div>
           ))}
@@ -108,9 +109,9 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <ul className="grid gap-4 md:grid-cols-3">
           {c.services.items.filter((x) => x.key !== s.key).slice(0, 6).map((x) => (
             <li key={x.key}>
-              <Link href={{ pathname: "/servicos/[slug]", params: { slug: x.slug } }} className="block h-full rounded-card border border-navy/10 bg-white p-5 hover:border-gold">
-                <h3 className="font-serif text-lg text-navy">{x.name}</h3>
-                <p className="mt-2 text-sm text-slate">{x.deliverable}</p>
+              <Link href={{ pathname: "/servicos/[slug]", params: { slug: x.slug } }} className="block h-full rounded-card border border-brand/10 bg-white p-5 hover:border-copper">
+                <h3 className="font-display text-lg text-brand">{x.name}</h3>
+                <p className="mt-2 text-sm text-muted">{x.deliverable}</p>
               </Link>
             </li>
           ))}

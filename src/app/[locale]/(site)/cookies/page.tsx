@@ -7,7 +7,7 @@ import { Section, H1 } from "@/components/ui";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params; const c = getContent(locale);
-  return { title: c.legal.cookies.title, robots: { index: false }, alternates: buildAlternates(locale as Locale, { pathname: "/cookies" }) };
+  return { title: c.legal.cookies.title, description: c.legal.cookies.metaDescription, alternates: buildAlternates(locale as Locale, { pathname: "/cookies" }) };
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {

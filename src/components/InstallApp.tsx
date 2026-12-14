@@ -19,7 +19,7 @@ export default function InstallApp({ variant = "footer" }: { variant?: "footer" 
   }, []);
   if (done) return null;
   if (!evt && !ios) return null;
-  const cls = variant === "footer" ? "inline-flex items-center gap-2 rounded border border-cream/40 px-3 py-2 text-sm text-cream hover:bg-cream/10" : "flex items-center gap-2 rounded px-2 py-2 text-navy hover:bg-cream";
-  if (ios) return <p className={variant === "footer" ? "text-xs text-cream/70" : "text-sm text-slate"}>{t("ios")}</p>;
+  const cls = variant === "footer" ? "inline-flex items-center gap-2 rounded border border-canvas/40 px-3 py-2 text-sm text-canvas hover:bg-canvas/10" : "flex items-center gap-2 rounded px-2 py-2 text-brand hover:bg-canvas";
+  if (ios) return <p className={variant === "footer" ? "text-xs text-canvas/70" : "text-sm text-muted"}>{t("ios")}</p>;
   return <button onClick={async () => { await evt!.prompt(); const c = await evt!.userChoice; if (c.outcome === "accepted") setDone(true); }} className={cls}><Icons.download className="h-4 w-4" />{t("install")}</button>;
 }
