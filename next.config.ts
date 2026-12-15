@@ -17,6 +17,15 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
+  async redirects() {
+    // Os caminhos de catalogo em PT e ES passaram de "produtos" para "servicos".
+    return [
+      { source: "/pt/produtos", destination: "/pt/servicos", permanent: true },
+      { source: "/pt/produtos/:slug", destination: "/pt/servicos/:slug", permanent: true },
+      { source: "/es/productos", destination: "/es/servicios", permanent: true },
+      { source: "/es/productos/:slug", destination: "/es/servicios/:slug", permanent: true },
+    ];
+  },
 };
 
 export default withNextIntl(nextConfig);

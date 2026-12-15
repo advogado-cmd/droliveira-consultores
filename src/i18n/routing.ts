@@ -10,8 +10,8 @@ export const routing = defineRouting({
   localePrefix: "always",
   pathnames: {
     "/": "/",
-    "/servicos": { pt: "/produtos", en: "/products", es: "/productos" },
-    "/servicos/[slug]": { pt: "/produtos/[slug]", en: "/products/[slug]", es: "/productos/[slug]" },
+    "/servicos": { pt: "/servicos", en: "/products", es: "/servicios" },
+    "/servicos/[slug]": { pt: "/servicos/[slug]", en: "/products/[slug]", es: "/servicios/[slug]" },
     "/segmentos": { pt: "/segmentos", en: "/sectors", es: "/sectores" },
     "/segmentos/[slug]": { pt: "/segmentos/[slug]", en: "/sectors/[slug]", es: "/sectores/[slug]" },
     "/metodo": { pt: "/metodo", en: "/method", es: "/metodo" },

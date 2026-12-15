@@ -9,16 +9,17 @@ Operação: São Paulo (principal) e Recife (base Nordeste). Atendimento em todo
 ## Método: Matriz DRO 360
 Quatro famílias (financeira, estratégica, operacional, estrutural e regulatória) e catorze frentes de risco, cada uma classificada em crítico, alto, médio ou baixo, com valor estimado em reais por ano nos pontos quantificáveis. Apuração sobre documento: notas fiscais eletrônicas de até cinco anos, declarações, contratos, licenças, cadastros públicos e visita técnica. Fluxo em três etapas: Diagnóstico, Relatório e Implementação estratégica.
 
-## Produtos
-- Matriz de Conformidade Operacional: diagnóstico de entrada em 7 a 10 dias úteis, a partir de R$ 14.000. https://droliveiraconsultores.com.br/pt/produtos/matriz-de-conformidade-operacional
-- Auditoria de Integridade de Receita (glosas): 3 a 5 semanas, com opção de êxito de 10% a 18% sobre a margem recuperada no primeiro ano. https://droliveiraconsultores.com.br/pt/produtos/auditoria-de-glosas
-- Due Diligence 360 de Saúde: 3 a 6 semanas. https://droliveiraconsultores.com.br/pt/produtos/due-diligence-360
-- Mapa de Risco Regulatório: 2 a 4 semanas. https://droliveiraconsultores.com.br/pt/produtos/mapa-de-risco-regulatorio
-- Auditoria Tributária Operacional: 3 a 5 semanas. https://droliveiraconsultores.com.br/pt/produtos/auditoria-tributaria-operacional
-- Governança de IA e Dados em Saúde: 2 a 4 semanas. https://droliveiraconsultores.com.br/pt/produtos/governanca-de-ia-e-dados
-- Due Diligence Transacional (M&A): 4 a 8 semanas, R$ 30.000 a R$ 80.000. https://droliveiraconsultores.com.br/pt/produtos/due-diligence-transacional
-- Diagnóstico Organizacional e NR-1: 3 a 6 semanas, a partir de R$ 18.000. https://droliveiraconsultores.com.br/pt/produtos/diagnostico-organizacional-e-nr-1
-- Implementação Estratégica: 12 meses, a partir de R$ 9.000 por mês. https://droliveiraconsultores.com.br/pt/produtos/implementacao-estrategica
+## Serviços (PT) · Products (EN) · Servicios (ES)
+- Matriz de Conformidade Operacional: diagnóstico de entrada em 7 a 10 dias úteis. https://droliveiraconsultores.com.br/pt/servicos/matriz-de-conformidade-operacional
+- Auditoria de Integridade de Receita (glosas): 3 a 5 semanas. https://droliveiraconsultores.com.br/pt/servicos/auditoria-de-glosas
+- Due Diligence 360 de Saúde: 3 a 6 semanas. https://droliveiraconsultores.com.br/pt/servicos/due-diligence-360
+- Mapa de Risco Regulatório: 2 a 4 semanas. https://droliveiraconsultores.com.br/pt/servicos/mapa-de-risco-regulatorio
+- Auditoria Tributária Operacional: 3 a 5 semanas. https://droliveiraconsultores.com.br/pt/servicos/auditoria-tributaria-operacional
+- Governança de IA e Dados em Saúde: 2 a 4 semanas. https://droliveiraconsultores.com.br/pt/servicos/governanca-de-ia-e-dados
+- Due Diligence Transacional (M&A): 4 a 8 semanas. https://droliveiraconsultores.com.br/pt/servicos/due-diligence-transacional
+- Diagnóstico Organizacional e NR-1: 3 a 6 semanas. https://droliveiraconsultores.com.br/pt/servicos/diagnostico-organizacional-e-nr-1
+- Implementação Estratégica: 12 meses. https://droliveiraconsultores.com.br/pt/servicos/implementacao-estrategica
+Investimento: não publicamos tabela de preços. O valor de cada serviço é apresentado na reunião de diagnóstico, conforme o escopo apurado.
 
 ## Segmentos
 Hospitais e clínicas médicas · Clínicas odontológicas · Clínicas e hospitais veterinários · Clínicas de estética · Laboratórios, healthtechs e IA em saúde.

@@ -1,6 +1,6 @@
 {
   "nav": {
-    "services": "Productos",
+    "services": "Servicios",
     "sectors": "Sectores",
     "method": "Método",
     "about": "Sobre",
@@ -85,8 +85,8 @@
     "deliverable": "Entrega",
     "timeline": "Plazo",
     "rules": "Cuatro reglas del método",
-    "products": "Productos",
-    "allProducts": "Todos los productos",
+    "products": "Servicios",
+    "allProducts": "Todos los servicios",
     "whatWeMeasure": "Qué medimos",
     "inputs": "Qué necesitamos recibir",
     "price": "Inversión"
