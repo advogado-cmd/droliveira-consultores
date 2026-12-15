@@ -11,6 +11,7 @@ export type ExtraPages = {
   };
   partners: {
     metaTitle: string; metaDescription: string; title: string; intro: string;
+    engine: { eyebrow: string; title: string; body: string[]; url: string; cta: string };
     items: { name: string; url: string; role: string; text: string; front: string; disclosure?: string }[];
     note: string;
   };
@@ -61,10 +62,20 @@ const pt: ExtraPages = {
     metaDescription: "Telepat.IA, Carliane e Giiinga: empresas parceiras que potencializam frentes específicas da Matriz DRO 360, sempre com contratação autônoma.",
     title: "Parceiros estratégicos",
     intro: "A consultoria conduz a apuração e o plano. Quando uma frente exige capacidade técnica especializada, trabalhamos com empresas parceiras. A contratação de qualquer parceiro é sempre opcional, autônoma e regida por contrato próprio entre a empresa e o parceiro.",
+    engine: {
+      eyebrow: "Tecnologia metodológica",
+      title: "Giiinga é o motor de execução do método DRO 360",
+      body: [
+        "A Dr Oliveira Consultores desenha e audita o método: o que se mede, com que documento se comprova e em que ordem se resolve. A Giiinga é a camada de tecnologia que executa esse método — instrumenta a coleta, constrói os produtos digitais, os painéis e a presença de marca que saem do diagnóstico.",
+        "São duas empresas distintas, com contratos próprios. A relação é metodológica: o método é da consultoria, a execução tecnológica é da Giiinga. Contratar a implementação pela Giiinga é opcional e não altera o escopo nem o preço da apuração.",
+      ],
+      url: "https://giiinga.com.br",
+      cta: "Conhecer a Giiinga",
+    },
     items: [
       { name: "Telepat.IA", url: "https://telepat.ia.br", role: "Tecnologia e engenharia de inteligência artificial", text: "Arquitetura determinística de IA, confiabilidade, auditoria de prompts e de dados e automação segura para operações de saúde.", front: "Frente de Dados e IA · produtos de Governança de IA e Dados e de Implementação Estratégica", disclosure: "Transparência: Carlos Fernando Lopes de Oliveira participa societariamente da Telepat.IA. A contratação da plataforma é sempre opcional e independente da contratação da consultoria." },
       { name: "Carliane", url: "https://carliane.com.br", role: "Mentoria executiva e advisory", text: "Liderança C-level, estruturação de diretorias clínicas, governança de pessoas e cultura organizacional.", front: "Eixo de Organização e Pessoas · produtos de Diagnóstico Organizacional e NR-1 e de Implementação Estratégica" },
-      { name: "Giiinga", url: "https://giiinga.com.br", role: "Produto digital, design e engenharia web", text: "Construção e manutenção de produtos digitais, sites e plataformas, do design ao deploy.", front: "Frente de Posicionamento e presença digital" },
+      { name: "Giiinga", url: "https://giiinga.com.br", role: "Tecnologia metodológica e execução digital", text: "Motor de execução do método DRO 360: produtos digitais, sites, painéis e presença de marca, do design ao deploy.", front: "Frente de Posicionamento e presença digital · Implementação Estratégica" },
     ],
     note: "Nenhum parceiro tem exclusividade. A empresa contratante pode usar os próprios fornecedores em qualquer frente, sem impacto no escopo ou no preço do nosso trabalho.",
   },
@@ -132,10 +143,20 @@ const en: ExtraPages = {
     metaDescription: "Telepat.IA, Carliane and Giiinga: partner companies that strengthen specific fronts of the DRO 360 Matrix, always contracted independently.",
     title: "Strategic partners",
     intro: "The consultancy runs the analysis and the plan. When a workstream requires specialised technical capacity, we work with partner companies. Engaging any partner is always optional, independent and governed by a separate contract between the company and that partner.",
+    engine: {
+      eyebrow: "Methodological technology",
+      title: "Giiinga is the execution engine of the DRO 360 method",
+      body: [
+        "Dr Oliveira Consultores designs and audits the method: what gets measured, which document proves it and in which order it gets fixed. Giiinga is the technology layer that executes that method — it instruments the data collection and builds the digital products, dashboards and brand presence that come out of the diagnosis.",
+        "They are two separate companies, each with its own contract. The relationship is methodological: the method belongs to the consultancy, the technological execution to Giiinga. Hiring Giiinga for implementation is optional and changes neither the scope nor the price of the assessment.",
+      ],
+      url: "https://giiinga.com.br",
+      cta: "Visit Giiinga",
+    },
     items: [
       { name: "Telepat.IA", url: "https://telepat.ia.br", role: "Artificial intelligence engineering", text: "Deterministic AI architecture, reliability, prompt and data auditing, and safe automation for healthcare operations.", front: "Data and AI front · AI and Data Governance and Strategic Implementation products", disclosure: "Disclosure: Carlos Fernando Lopes de Oliveira holds an equity interest in Telepat.IA. Engaging the platform is always optional and independent from engaging the consultancy." },
       { name: "Carliane", url: "https://carliane.com.br", role: "Executive mentoring and advisory", text: "C-level leadership, clinical board structuring, people governance and organisational culture.", front: "Organisation and People axis · Organisational Diagnosis and NR-1 and Strategic Implementation products" },
-      { name: "Giiinga", url: "https://giiinga.com.br", role: "Digital product, design and web engineering", text: "Building and maintaining digital products, websites and platforms, from design to deploy.", front: "Positioning and digital presence front" },
+      { name: "Giiinga", url: "https://giiinga.com.br", role: "Methodological technology and digital execution", text: "Execution engine of the DRO 360 method: digital products, websites, dashboards and brand presence, from design to deploy.", front: "Positioning and digital presence front · Strategic Implementation" },
     ],
     note: "No partner holds exclusivity. The contracting company may use its own suppliers on any front, with no impact on our scope or price.",
   },
@@ -203,10 +224,20 @@ const es: ExtraPages = {
     metaDescription: "Telepat.IA, Carliane y Giiinga: empresas socias que potencian frentes específicos de la Matriz DRO 360, siempre con contratación autónoma.",
     title: "Socios estratégicos",
     intro: "La consultoría conduce el análisis y el plan. Cuando un frente exige capacidad técnica especializada, trabajamos con empresas socias. La contratación de cualquier socio es siempre opcional, autónoma y regida por un contrato propio entre la empresa y ese socio.",
+    engine: {
+      eyebrow: "Tecnología metodológica",
+      title: "Giiinga es el motor de ejecución del método DRO 360",
+      body: [
+        "Dr Oliveira Consultores diseña y audita el método: qué se mide, con qué documento se comprueba y en qué orden se resuelve. Giiinga es la capa de tecnología que ejecuta ese método — instrumenta la recolección y construye los productos digitales, los paneles y la presencia de marca que salen del diagnóstico.",
+        "Son dos empresas distintas, con contratos propios. La relación es metodológica: el método es de la consultoría, la ejecución tecnológica es de Giiinga. Contratar la implementación con Giiinga es opcional y no altera el alcance ni el precio del levantamiento.",
+      ],
+      url: "https://giiinga.com.br",
+      cta: "Conocer Giiinga",
+    },
     items: [
       { name: "Telepat.IA", url: "https://telepat.ia.br", role: "Tecnología e ingeniería de inteligencia artificial", text: "Arquitectura determinística de IA, confiabilidad, auditoría de prompts y datos y automatización segura para operaciones de salud.", front: "Frente de Datos e IA · productos de Gobernanza de IA y Datos e Implementación Estratégica", disclosure: "Transparencia: Carlos Fernando Lopes de Oliveira participa societariamente en Telepat.IA. La contratación de la plataforma es siempre opcional e independiente de la contratación de la consultoría." },
       { name: "Carliane", url: "https://carliane.com.br", role: "Mentoría ejecutiva y advisory", text: "Liderazgo C-level, estructuración de direcciones clínicas, gobernanza de personas y cultura organizacional.", front: "Eje de Organización y Personas · productos de Diagnóstico Organizacional y NR-1 e Implementación Estratégica" },
-      { name: "Giiinga", url: "https://giiinga.com.br", role: "Producto digital, diseño e ingeniería web", text: "Construcción y mantenimiento de productos digitales, sitios y plataformas, del diseño al deploy.", front: "Frente de Posicionamiento y presencia digital" },
+      { name: "Giiinga", url: "https://giiinga.com.br", role: "Tecnología metodológica y ejecución digital", text: "Motor de ejecución del método DRO 360: productos digitales, sitios, paneles y presencia de marca, del diseño al deploy.", front: "Frente de Posicionamiento y presencia digital · Implementación Estratégica" },
     ],
     note: "Ningún socio tiene exclusividad. La empresa contratante puede usar sus propios proveedores en cualquier frente, sin impacto en el alcance ni en el precio de nuestro trabajo.",
   },

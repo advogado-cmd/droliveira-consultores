@@ -20,6 +20,16 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <H1>{e.partners.title}</H1>
         <p className="mt-4 max-w-3xl text-lg text-muted">{e.partners.intro}</p>
       </Section>
+      <Section tone="navy" className="pt-0 md:pt-0">
+        <div className="rounded-card border border-copper/40 bg-brand-900/40 p-7 md:p-9">
+          <p className="font-mono text-xs uppercase tracking-widest text-copper">{e.partners.engine.eyebrow}</p>
+          <h2 className="mt-3 max-w-3xl font-display text-2xl leading-tight text-canvas md:text-3xl">{e.partners.engine.title}</h2>
+          {e.partners.engine.body.map((b) => (
+            <p key={b} className="mt-4 max-w-3xl text-[15px] leading-relaxed text-canvas/85">{b}</p>
+          ))}
+          <a href={e.partners.engine.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block text-sm font-medium text-canvas underline decoration-copper decoration-2 underline-offset-4 hover:text-copper">{e.partners.engine.cta} →</a>
+        </div>
+      </Section>
       <Section tone="cream" className="pt-0 md:pt-0">
         <ul className="grid gap-5 md:grid-cols-3">
           {e.partners.items.map((p) => (
