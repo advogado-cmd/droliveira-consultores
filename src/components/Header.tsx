@@ -6,7 +6,7 @@ import LanguageSwitcher from "./LanguageSwitcher";
 import { whatsappHref } from "@/lib/site";
 import { SearchButton } from "./SearchDialog";
 import { Icons } from "./icons";
-import BrandLogo from "./BrandLogo";
+import { BrandLogo } from "./BrandLogo";
 
 const items = [
   { href: "/servicos", key: "services" },
@@ -29,7 +29,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-brand/10 bg-surface/95 backdrop-blur">
       <div className="container flex h-16 items-center justify-between gap-4">
         <Link href="/" className="flex items-center" aria-label="Dr Oliveira Consultores Associados">
-          <BrandLogo variant="light" className="h-10 w-auto shrink-0" />
+          <BrandLogo variant="full" tone="light" height={44} className="h-9 w-auto shrink-0 sm:h-11" />
         </Link>
         <nav className="hidden items-center gap-5 text-sm font-medium text-brand xl:flex" aria-label="Principal">
           {items.map((i) => (

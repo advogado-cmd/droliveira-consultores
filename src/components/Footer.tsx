@@ -3,7 +3,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { BRAND, SOCIALS, PHONE, EMAIL } from "@/lib/site";
 import { Icons } from "./icons";
-import BrandLogo from "./BrandLogo";
+import { BrandLogo } from "./BrandLogo";
 import InstallApp from "./InstallApp";
 
 export default function Footer() {
@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className="mt-20 border-t-4 border-copper bg-graphite-950 pb-16 text-canvas lg:pb-0">
       <div className="container grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <BrandLogo variant="dark" className="h-11 w-auto" />
+          <BrandLogo variant="full" tone="dark" height={56} />
           <p className="mt-4 max-w-md font-display text-lg text-canvas/90">{t("tagline")}</p>
           <p className="mt-3 text-sm text-canvas/70">{t("cities")}</p>
           <p className="mt-4 text-sm text-canvas/80"><a href={`tel:${PHONE.replace(/\D/g, "")}`} className="hover:text-copper">{PHONE}</a> · <a href={`mailto:${EMAIL}`} className="hover:text-copper">{EMAIL}</a></p>
